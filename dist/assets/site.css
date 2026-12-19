@@ -567,3 +567,7 @@ body{background:radial-gradient(ellipse at 80% -10%,#202a52 0,transparent 45%),v
 .field input,.field select,.field textarea{background:#0b1120;border-color:#4c617a}
 .form-note{background:#18243b;border-color:#526b88;color:#e4edff}
 @media(max-width:800px){.home-hero::after{background:linear-gradient(90deg,#070b17f5,#091022b8 75%,#09102266),linear-gradient(0deg,#080b15,transparent 40%)}}
+
+/* FABTRON event cards: balanced six-card grid and phone layout */
+@media(min-width:1025px){.event-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.event-cards{grid-template-columns:minmax(0,1fr)}.event-card{min-height:145px}.home-hero h1{font-size:clamp(47px,11vw,72px)}.event-line{overflow-wrap:anywhere}}
