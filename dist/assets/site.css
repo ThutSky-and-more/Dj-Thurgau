@@ -540,3 +540,30 @@ a.visual-media:hover img { transform: scale(1.025); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* FABTRON identity — neon signal, clean stage typography */
+:root{--ink:#080b15;--panel:#101625;--panel-2:#192138;--line:#344158;--paper:#f5f8ff;--muted:#c1ccdf;--quiet:#9aaec5;--accent:#66eaf8;--accent-hover:#b5f7ff;--accent-ink:#06121b}
+body{background:radial-gradient(ellipse at 80% -10%,#202a52 0,transparent 45%),var(--ink)}
+.site-header{background:#090d19e8;backdrop-filter:blur(16px)}
+.brand-name{letter-spacing:.11em;font-size:1.55rem;text-shadow:0 0 25px #66eaf83b}
+.brand-note{letter-spacing:.17em;color:#b2c8dd}
+.brand img{filter:drop-shadow(0 0 12px #66eaf84a)}
+.button{border-radius:6px}
+.button-primary{box-shadow:0 8px 34px #48dff42c}
+.button-ghost{background:#0b1322bb;border-color:#6b8098}
+.home-hero{background:#080d1b}
+.home-hero::after{background:linear-gradient(0deg,#080b15ee,transparent 38%),linear-gradient(90deg,#070b17f5 0%,#091022d6 36%,#09102280 66%,#080c1826 100%)}
+.home-hero::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(circle at 76% 35%,#7463ff55,transparent 42%);pointer-events:none}
+.home-hero h1{font-size:clamp(70px,10vw,155px);letter-spacing:-.03em}
+.home-hero .display strong{color:#66eaf8;text-shadow:0 0 42px #66eaf83c}
+.home-hero .lede{max-width:49ch;color:#e1eafa}
+.kicker .dot{box-shadow:0 0 0 4px #66eaf82b,0 0 18px #66eaf8}
+.event-card,.gallery-item,.booking-form,.gear article{border-radius:9px}
+.event-card:hover{box-shadow:0 0 0 1px #66eaf83a,0 12px 35px #0005}
+.booking-band{background:linear-gradient(105deg,#63e8f5,#a3a1ff)}
+.booking-band .kicker{color:#071527}
+.booking-band .button-dark{background:#0b1427}
+.booking-page{background:radial-gradient(ellipse at 12% 0%,#1a2c55,transparent 48%),var(--ink)}
+.field input,.field select,.field textarea{background:#0b1120;border-color:#4c617a}
+.form-note{background:#18243b;border-color:#526b88;color:#e4edff}
+@media(max-width:800px){.home-hero::after{background:linear-gradient(90deg,#070b17f5,#091022b8 75%,#09102266),linear-gradient(0deg,#080b15,transparent 40%)}}
