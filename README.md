@@ -1,4 +1,4 @@
-# DJ Thurgau
+# FABTRON
 
 Statische Website für einen Open-Format-DJ. Die Website-Dateien liegen im Ordner dist. Öffne dist/index.html, um die Website lokal anzuschauen.
 
@@ -30,7 +30,7 @@ Die Sitemap und die kanonischen URLs verwenden https://djthurgau.netlify.app/. S
 
 ## Vor dem öffentlichen Start
 
-- DJ Thurgau ist der gewählte Arbeitsname. Er steht im Kopf, im Fuss und in den Seitentiteln.
+- FABTRON ist der gewählte Arbeitsname. Er steht im Kopf, im Fuss und in den Seitentiteln.
 - Ergänze unter **Kontakt** in dist/datenschutz.html die Identität und Kontaktdaten des verantwortlichen Betreibers sowie die Angaben zu deiner tatsächlichen Datenbearbeitung und Hosting-Konfiguration. [Informationen des EDÖB](https://www.edoeb.admin.ch/de/datenschutzerklaerungen-im-internet)
 - Die als Stimmungsbilder gekennzeichneten Motive wurden für diese Website generiert.
 - Die Schriften werden lokal geladen. Lizenz und Urheberhinweise zu Open Sans findest du in dist/assets/fonts.
